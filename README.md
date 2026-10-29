@@ -1,4 +1,4 @@
-# ecobee (ecobee)
+# ecobee
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,103 +64,129 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ecobee makes smart Wi-Fi thermostats, room sensors, cameras, and other connected home devices. The ecobee API is a REST-like JSON interface, based at `https://api.ecobee.com/1/`, that lets authorized third-party applications read and control registered ecobee thermostats - retrieving live runtime state, settings, sensors, and equipment status, updating programs and comfort settings via thermostat functions, pulling historical runtime and meter reports, grouping thermostats, and (for EMS and Utility accounts) organizing thermostats in a management-set hierarchy and issuing demand response events. Authorization uses OAuth 2.0 with an ecobee PIN flow or the standard authorization-code flow, plus refresh tokens.
+ecobee makes smart Wi-Fi thermostats, room sensors, cameras, and other connected home devices. The ecobee API is a REST-like JSON interface, based at https://api.ecobee.com/1/, that lets authorized third-party applications read and control registered ecobee thermostats - retrieving live runtime state, settings, sensors, and equipment status, updating programs and comfort settings via thermostat functions, pulling historical runtime and meter reports, grouping thermostats, and (for EMS and Utility accounts) organizing thermostats in a management-set hierarchy and issuing demand response events. Authorization uses OAuth 2.0 with an ecobee PIN flow or the standard authorization-code flow, plus refresh tokens. NOTE - as of late 2024 ecobee closed its developer program to new API-key registrations; existing keys continue to function.
 
-> **Developer program status:** As of late 2024, ecobee closed its consumer developer program to **new** API-key registrations. Existing API keys continue to function, and the underlying v1 API remains documented and operational. EMS/Utility (commercial energy) access is arranged directly with ecobee. This descriptor documents the API honestly as real but with restricted new onboarding.
+**Areas:** Smart Home · Thermostat · IoT · HVAC · Energy · Home Automation · Demand Response
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/ecobee/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/ecobee/refs/heads/main/apis.yml)
+## ecobee on APIs.io
 
-## Tags
+Everything profiled for ecobee is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ecobee/](https://apis.io/providers/ecobee/)** — or go straight to one of the APIs or properties below.
 
-- Smart Home
-- Thermostat
-- IoT
-- HVAC
-- Energy
-- Home Automation
-- Demand Response
+### APIs (7)
 
-## Timestamps
+- [ecobee Authorization API](https://apis.io/apis/ecobee/ecobee-authorization-api/) — OAuth 2.0 PIN and authorization-code flows and token refresh.
+- [ecobee Demand Response API](https://apis.io/apis/ecobee/ecobee-demand-response-api/) — Utility demand response events.
+- [ecobee Group API](https://apis.io/apis/ecobee/ecobee-group-api/) — Group registered thermostats.
+- [ecobee Hierarchy API](https://apis.io/apis/ecobee/ecobee-hierarchy-api/) — EMS/Utility management-set hierarchy of thermostats, sets, and users.
+- [ecobee Reports API](https://apis.io/apis/ecobee/ecobee-reports-api/) — Historical runtime and meter reports.
+- [ecobee Thermostat API](https://apis.io/apis/ecobee/ecobee-thermostat-api/) — Read thermostat state and poll for changes.
+- [ecobee Thermostat Update API](https://apis.io/apis/ecobee/ecobee-thermostat-update-api/) — Update writable properties and run thermostat functions.
 
-- **Created:** 2026-07-03
-- **Modified:** 2026-07-03
+### Published properties
 
-## APIs
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-### ecobee Thermostat API
+#### Agentic access (1)
 
-Retrieve registered ecobee thermostats and their selectable data (runtime state, settings, program, events, alerts, remote sensors, equipment status) via `GET /thermostat`, and poll for changes efficiently with `GET /thermostatSummary`.
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- **Human URL:** [get-thermostats](https://www.ecobee.com/home/developer/api/documentation/v1/operations/get-thermostats.shtml)
-- **Base URL:** `https://api.ecobee.com/1`
+- [Ecobee Agentic Access](https://apis.io/agentic-access/ecobee/ecobee-agentic-access/)
 
-### ecobee Thermostat Update and Functions API
+#### Collections (8)
 
-Update writable thermostat properties and run thermostat functions via `POST /thermostat` - set holds and comfort settings, resume program, send messages, control fan/vents. Requires the `smartWrite` scope.
+Postman and Open Collection request collections.
 
-- **Human URL:** [post-update-thermostats](https://www.ecobee.com/home/developer/api/documentation/v1/operations/post-update-thermostats.shtml)
-- **Base URL:** `https://api.ecobee.com/1`
+- [ecobee API](https://apis.io/collections/ecobee/open-ecobee/)
+- [ecobee Authorization API](https://apis.io/collections/ecobee/open-ecobee-authorization-api/)
+- [ecobee Authorization Demand Response API](https://apis.io/collections/ecobee/open-ecobee-demand-response-api/)
+- [ecobee Authorization Group API](https://apis.io/collections/ecobee/open-ecobee-group-api/)
+- [ecobee Authorization Hierarchy API](https://apis.io/collections/ecobee/open-ecobee-hierarchy-api/)
+- [ecobee Authorization Reports API](https://apis.io/collections/ecobee/open-ecobee-reports-api/)
+- [ecobee Authorization Thermostat API](https://apis.io/collections/ecobee/open-ecobee-thermostat-api/)
+- [ecobee Authorization Thermostat Update API](https://apis.io/collections/ecobee/open-ecobee-thermostat-update-api/)
 
-### ecobee Runtime Report API
+#### Security (2)
 
-Pull historical five-minute-interval runtime data for a set of thermostats via `GET /runtimeReport`. Limited to 25 thermostats and a 31-day window per request.
+Authentication, trust centre, and vulnerability disclosure.
 
-- **Human URL:** [get-runtime-report](https://www.ecobee.com/home/developer/api/documentation/v1/operations/get-runtime-report.shtml)
-- **Base URL:** `https://api.ecobee.com/1`
+- [Ecobee Authentication](https://apis.io/security/ecobee/ecobee-authentication/)
+- [Ecobee Domain Security](https://apis.io/security/ecobee/ecobee-domain-security/)
 
-### ecobee Group API
+#### Plans and pricing (1)
 
-Retrieve (`GET /group`) and update (`POST /group`) the grouping data for the thermostats registered to a user. Smart accounts only.
+Published plans, tiers and prices.
 
-- **Human URL:** [get-group](https://www.ecobee.com/home/developer/api/documentation/v1/operations/get-group.shtml)
-- **Base URL:** `https://api.ecobee.com/1`
+- [Ecobee Plans Pricing](https://apis.io/plans/ecobee/ecobee-plans-pricing/)
 
-### ecobee Demand Response API
+#### Rate limits (1)
 
-Issue, list, and cancel Demand Response events against a set of thermostats via `/demandResponse`. Utility accounts only.
+Published request limits.
 
-- **Human URL:** [post-issue-demand-response](https://www.ecobee.com/home/developer/api/documentation/v1/operations/post-issue-demand-response.shtml)
-- **Base URL:** `https://api.ecobee.com/1`
+- [Ecobee Rate Limits](https://apis.io/rate-limits/ecobee/ecobee-rate-limits/)
 
-### ecobee Hierarchy API
+#### FinOps (1)
 
-Organize EMS and Utility fleets in a management-set hierarchy - register/unregister/move/assign thermostats (`/hierarchy/thermostat`), manage management sets (`/hierarchy/set`), and manage users (`/hierarchy/user`). EMS and Utility accounts only.
+What the API costs to run, by operation.
 
-- **Human URL:** [getting-started-management-set-hierarchy](https://www.ecobee.com/home/developer/api/documentation/v1/operations/hierarchy/getting-started-management-set-hierarchy.shtml)
-- **Base URL:** `https://api.ecobee.com/1`
+- [Ecobee Finops](https://apis.io/finops/ecobee/ecobee-finops/)
 
-### ecobee Meter Report API
+## Where to find this API
 
-Retrieve meter reading history (energy / metering data) for a set of thermostats via `GET /meterReport`. EMS and Utility accounts.
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- **Human URL:** [operations-intro](https://www.ecobee.com/home/developer/api/documentation/v1/operations/operations-intro.shtml)
-- **Base URL:** `https://api.ecobee.com/1`
-
-### ecobee Authorization API
-
-OAuth 2.0 authorization. `GET /authorize` starts the ecobee PIN flow (`response_type=ecobeePin`) or the authorization-code flow; `POST /token` exchanges an authorization code and refreshes expired access tokens. Scopes: `smartRead`, `smartWrite`, `ems`.
-
-- **Human URL:** [auth-intro](https://www.ecobee.com/home/developer/api/documentation/v1/auth/auth-intro.shtml)
-- **Base URL:** `https://api.ecobee.com`
-
-## Common Properties
-
-- [GitHub Organization](https://github.com/ecobee)
-- [LinkedIn](https://www.linkedin.com/company/ecobee)
 - [Website](https://www.ecobee.com)
 - [Documentation](https://www.ecobee.com/home/developer/api/introduction/index.shtml)
-- [Plans](plans/ecobee-plans-pricing.yml)
-- [Rate Limits](rate-limits/ecobee-rate-limits.yml)
-- [Fin Ops](finops/ecobee-finops.yml)
+- [GitHub](https://github.com/ecobee)
 
-## Artifacts
+## API Evangelist rating
 
-- **OpenAPI:** [openapi/ecobee-openapi.yml](openapi/ecobee-openapi.yml)
-- **Postman Collection:** [collections/ecobee.postman_collection.json](collections/ecobee.postman_collection.json)
-- **Open Collection:** [collections/ecobee.opencollection.json](collections/ecobee.opencollection.json)
-- **Review:** [review.yml](review.yml)
+**Kin Score 26.6** — thin · rubric 0.24.0 · scored 2026-10-17
 
-## Maintainers
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 51.3 |
+| Contract governance | 0.0 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 29.8 |
+| Access clarity | 5.3 |
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Agent readiness 19.6** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 9.8** — Energy & Utilities
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ecobee/](https://apis.io/providers/ecobee/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ecobee: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/ecobee/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
