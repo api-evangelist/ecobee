@@ -90,7 +90,31 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Ecobee Agentic Access](https://apis.io/agentic-access/ecobee/ecobee-agentic-access/)
+- [ecobee Agentic Access](https://apis.io/agentic-access/ecobee/ecobee-agentic-access/)
+
+#### JSON Schema (13)
+
+The data models the API reads and writes.
+
+- [DemandResponseRequest](https://apis.io/schemas/ecobee/ecobee-demand-response-request/)
+- [GroupRequest](https://apis.io/schemas/ecobee/ecobee-group-request/)
+- [GroupResponse](https://apis.io/schemas/ecobee/ecobee-group-response/)
+- [HierarchySetRequest](https://apis.io/schemas/ecobee/ecobee-hierarchy-set-request/)
+- [HierarchyThermostatRequest](https://apis.io/schemas/ecobee/ecobee-hierarchy-thermostat-request/)
+- [HierarchyUserRequest](https://apis.io/schemas/ecobee/ecobee-hierarchy-user-request/)
+- [PinResponse](https://apis.io/schemas/ecobee/ecobee-pin-response/)
+- [RuntimeReportResponse](https://apis.io/schemas/ecobee/ecobee-runtime-report-response/)
+- [StatusResponse](https://apis.io/schemas/ecobee/ecobee-status-response/)
+- [ThermostatResponse](https://apis.io/schemas/ecobee/ecobee-thermostat-response/)
+- [ThermostatSummaryResponse](https://apis.io/schemas/ecobee/ecobee-thermostat-summary-response/)
+- [TokenResponse](https://apis.io/schemas/ecobee/ecobee-token-response/)
+- [UpdateThermostatRequest](https://apis.io/schemas/ecobee/ecobee-update-thermostat-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Ecobee Context](https://apis.io/jsonld/ecobee/ecobee-context/)
 
 #### Collections (8)
 
@@ -105,30 +129,48 @@ Postman and Open Collection request collections.
 - [ecobee Authorization Thermostat API](https://apis.io/collections/ecobee/open-ecobee-thermostat-api/)
 - [ecobee Authorization Thermostat Update API](https://apis.io/collections/ecobee/open-ecobee-thermostat-update-api/)
 
+#### Overlays (7)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [ecobee Authorization Api Phrasing Overlay](https://apis.io/overlays/ecobee/ecobee-authorization-api-phrasing-overlay/)
+- [ecobee Demand Response Api Phrasing Overlay](https://apis.io/overlays/ecobee/ecobee-demand-response-api-phrasing-overlay/)
+- [ecobee Group Api Phrasing Overlay](https://apis.io/overlays/ecobee/ecobee-group-api-phrasing-overlay/)
+- [ecobee Hierarchy Api Phrasing Overlay](https://apis.io/overlays/ecobee/ecobee-hierarchy-api-phrasing-overlay/)
+- [ecobee Reports Api Phrasing Overlay](https://apis.io/overlays/ecobee/ecobee-reports-api-phrasing-overlay/)
+- [ecobee Thermostat Api Phrasing Overlay](https://apis.io/overlays/ecobee/ecobee-thermostat-api-phrasing-overlay/)
+- [ecobee Thermostat Update Api Phrasing Overlay](https://apis.io/overlays/ecobee/ecobee-thermostat-update-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [ecobee API Rules](https://apis.io/rules/ecobee/ecobee-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Ecobee Authentication](https://apis.io/security/ecobee/ecobee-authentication/)
-- [Ecobee Domain Security](https://apis.io/security/ecobee/ecobee-domain-security/)
+- [ecobee Authentication](https://apis.io/security/ecobee/ecobee-authentication/)
+- [ecobee Domain Security](https://apis.io/security/ecobee/ecobee-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Ecobee Plans Pricing](https://apis.io/plans/ecobee/ecobee-plans-pricing/)
+- [ecobee Plans Pricing](https://apis.io/plans/ecobee/ecobee-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Ecobee Rate Limits](https://apis.io/rate-limits/ecobee/ecobee-rate-limits/)
+- [ecobee Rate Limits](https://apis.io/rate-limits/ecobee/ecobee-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Ecobee Finops](https://apis.io/finops/ecobee/ecobee-finops/)
+- [ecobee Finops](https://apis.io/finops/ecobee/ecobee-finops/)
 
 ## Where to find this API
 
@@ -136,22 +178,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.ecobee.com)
 - [Documentation](https://www.ecobee.com/home/developer/api/introduction/index.shtml)
+- [Getting started](https://developer.ecobee.com/home/developer/api/introduction/index.shtml)
+- [Sign up](https://www.ecobee.com/en-us/register/)
+- [Support](https://support.ecobee.com/s/?language=en_US)
+- [Terms of service](https://www.ecobee.com/en-us/terms-of-sale/)
+- [Privacy policy](https://www.ecobee.com/en-us/privacy-policy)
 - [GitHub](https://github.com/ecobee)
+- [Status](https://status.ecobee.com/)
 
 ## API Evangelist rating
 
-**Kin Score 26.6** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.6** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 51.3 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Contract quality | 55.8 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 29.8 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 19.6** — agent-aware
+**Agent readiness 26.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -161,7 +209,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -174,8 +222,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 9.8** — Energy & Utilities
+**Regulatory alignment 4.9** — Energy & Utilities
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ecobee/](https://apis.io/providers/ecobee/).
 
